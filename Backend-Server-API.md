@@ -35,14 +35,14 @@ GET /league - Retrieves all leagues
 
 * Request: -
 
-* Response: Array of League-objects: String id, String name, String ownerDisplayName
+* Response: Array of League-objects
 
 
 GET /league/[id] - Retrieves a specific league
 
 * Request: -
 
-* Response: A League-object: String id, String name, String ownerDisplayName, DateTime startDate, DateTime endDate
+* Response: A League-object
 
   * 404: "No league found"
 
@@ -53,3 +53,8 @@ POST /league _Requires session_ - Creates a new league
 * Response: -
 
   * 400: "Name is already taken"
+
+
+# **Objects**
+
+* League: String id, String name, String ownerDisplayName, DateTime startDate, DateTime endDate
