@@ -44,6 +44,7 @@ GET /league/[id] - Retrieves a specific league
 
 * Response: A League-object: String id, String name, String ownerDisplayName, DateTime startDate, DateTime endDate
 
+  * 404: "No league found"
 
 POST /league _Requires session_ - Creates a new league
 
